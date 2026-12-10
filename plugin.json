@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lev",
+  "version": "0.1.0",
+  "description": "Work your commercial real estate deals in Lev from a conversation: deals and lenders, CRM, lender search, deal files, memos and underwriting models, through the Lev connector.",
+  "author": {
+    "name": "Lev",
+    "url": "https://lev.com"
+  },
+  "homepage": "https://lev.com",
+  "license": "MIT",
+  "keywords": [
+    "lev",
+    "commercial-real-estate",
+    "debt-placement",
+    "deals",
+    "lenders",
+    "crm"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Lev",
+        "shortDescription": "Work your deals in Lev",
+        "longDescription": "Lev is a commercial real estate debt placement platform. This plugin connects to your Lev account and adds workflows for your deals and the lenders on them, your CRM, Lev's AI lender search, deal files and data rooms, and starting Lev's memo and underwriting-model agents. It acts as you, in your active Lev account, and sees only what you can see. Changes are real; paid steps such as a lender match or a contact reveal follow your account's approval settings.",
+        "developerName": "Lev",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://lev.com",
+        "supportURL": "https://help.lev.com",
+        "privacyPolicyURL": "https://lev.com/privacy",
+        "termsOfServiceURL": "https://lev.com/terms",
+        "defaultPrompt": [
+          "Where do my active deals stand, and which need attention this week?",
+          "Which lenders on my deal have replied, and what did they say?",
+          "Find lenders for my deal and add the best fits."
+        ],
+        "brandColor": "#003B39",
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
