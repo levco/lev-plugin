@@ -8,6 +8,18 @@
     "url": "https://lev.com"
   },
   "homepage": "https://lev.com",
+  "icon": "./assets/logo.png",
+  "privacyPolicyUrl": "https://lev.com/privacy",
+  "termsOfServiceUrl": "https://lev.com/terms",
+  "supportUrl": "https://help.lev.com",
+  "documentationUrl": "https://docs.lev.com",
   "license": "MIT",
-  "keywords": ["lev", "commercial-real-estate", "debt-placement", "deals", "lenders", "crm"]
+  "keywords": [
+    "lev",
+    "commercial-real-estate",
+    "debt-placement",
+    "deals",
+    "lenders",
+    "crm"
+  ]
 }
