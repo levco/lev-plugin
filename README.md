@@ -44,10 +44,12 @@ If you already added Lev's connector in Claude or ChatGPT, the plugin uses the s
 
 ## Files
 
-- `skills/<name>/SKILL.md`: the skills, shared by both hosts.
-- `.claude-plugin/plugin.json` and `.mcp.json`: the Claude plugin manifest and connector.
-- `plugin.json` and `mcp.json`: the OpenAI (Agent Plugins) manifest and connector.
-- `assets/`: the Lev logo.
+This repository holds one plugin per directory, built from the same skills:
+
+- `claude/`: the Claude plugin (`.claude-plugin/plugin.json`, `.mcp.json`). Submit this folder to Anthropic's directory.
+- `openai/`: the OpenAI (Agent Plugins) plugin (`plugin.json`, `mcp.json`). Submit this folder to OpenAI.
+
+Each has the same `skills/<name>/SKILL.md`, this README, the license and the Lev logo in `assets/`. They're kept apart because each directory reads only its own manifest files, and Claude's refuses OpenAI's connector file.
 
 ## Support
 

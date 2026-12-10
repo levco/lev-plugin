@@ -1,5 +1,5 @@
 {
-  "name": "lev",
+  "name": "lev-cre",
   "displayName": "Lev",
   "version": "0.1.0",
   "description": "Work your commercial real estate deals in Lev from a conversation: deals and lenders, CRM, lender search, deal files, memos and underwriting models, through the Lev connector.",
@@ -8,7 +8,7 @@
     "url": "https://lev.com"
   },
   "homepage": "https://lev.com",
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://lev.com/privacy",
   "termsOfServiceUrl": "https://lev.com/terms",
   "supportUrl": "https://help.lev.com",

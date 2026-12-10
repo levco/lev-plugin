@@ -1,6 +1,6 @@
 ---
 name: underwriting-model
-description: Use when the user wants Lev to build an underwriting model for a deal, for example "build an underwriting model", "UW model", "lender model" or "underwrite this deal". Lev's underwriting-model team builds it. This skill covers resolving the deal, choosing what data the model is built from, starting the run, following it, and handing back the model. Changes to a model that is already built go to Lev's document-edit agent.
+description: "Use when the user wants Lev to build an underwriting model for a deal, for example \"build an underwriting model\", \"UW model\", \"lender model\" or \"underwrite this deal\". Lev's underwriting-model team builds it. This skill covers resolving the deal, choosing what data the model is built from, starting the run, following it, and handing back the model. Changes to a model that is already built go to Lev's document-edit agent."
 ---
 
 # Underwriting model

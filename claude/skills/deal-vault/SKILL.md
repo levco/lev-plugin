@@ -1,6 +1,6 @@
 ---
 name: deal-vault
-description: Use for the files on a Lev deal. That covers its private Deal Resources, its Deal Room and any other shared vaults. It finds rooms, lists files and memos, explains who a room is shared with, reads what a document says or its extraction status, uploads, renames, reclassifies and organizes files, and starts fact extraction when the user asks. A room does not need to be open on screen to read it.
+description: "Use for the files on a Lev deal. That covers its private Deal Resources, its Deal Room and any other shared vaults. It finds rooms, lists files and memos, explains who a room is shared with, reads what a document says or its extraction status, uploads, renames, reclassifies and organizes files, and starts fact extraction when the user asks. A room does not need to be open on screen to read it."
 ---
 
 # Deal vault

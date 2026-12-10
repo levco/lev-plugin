@@ -1,6 +1,6 @@
 ---
 name: memo
-description: Use when the user wants Lev to build a memo document for a deal, as PowerPoint or Word, of any kind their templates support. Examples include an investment or credit memo, an IC memo, an offering memorandum or a BOV. Lev's memo agent builds it. This skill covers when to start that agent, how to follow the run, answer its questions and deliver the file, and how to handle follow-ups such as reopening or editing the memo.
+description: "Use when the user wants Lev to build a memo document for a deal, as PowerPoint or Word, of any kind their templates support. Examples include an investment or credit memo, an IC memo, an offering memorandum or a BOV. Lev's memo agent builds it. This skill covers when to start that agent, how to follow the run, answer its questions and deliver the file, and how to handle follow-ups such as reopening or editing the memo."
 ---
 
 # Memo

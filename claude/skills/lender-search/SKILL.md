@@ -1,6 +1,6 @@
 ---
 name: lender-search
-description: Use to find lenders for one of the user's Lev financing deals with Lev's AI lender match. The match ranks the lenders, from the user's own network and Lev's lender directory, whose programs fit that deal. Use it to run or rerun the match, look through or narrow what it found, explain why a lender matched, or add matched lenders to the deal. It is not a web search for new people or companies. It does not answer lender market questions without a deal, and it does not manage lenders already on a deal (that is the deals skill).
+description: "Use to find lenders for one of the user's Lev financing deals with Lev's AI lender match. The match ranks the lenders, from the user's own network and Lev's lender directory, whose programs fit that deal. Use it to run or rerun the match, look through or narrow what it found, explain why a lender matched, or add matched lenders to the deal. It is not a web search for new people or companies. It does not answer lender market questions without a deal, and it does not manage lenders already on a deal (that is the deals skill)."
 ---
 
 # Lender search

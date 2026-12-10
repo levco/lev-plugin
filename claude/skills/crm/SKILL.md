@@ -1,6 +1,6 @@
 ---
 name: crm
-description: Use for the user's own CRM in Lev, meaning the people and companies they know. That covers contacts and companies (lenders, sponsors, equity, brokers and others), their phones, emails, last exchange, notes and lender details, labels, and contact and company boards. It answers who they know at a firm, who has engaged, who should be the primary contact, and counts across the CRM. It also handles looking up, creating and updating contacts and companies, including pasted lists and spreadsheet imports. It does not find new people or companies on the web, and it sends no email or outreach.
+description: "Use for the user's own CRM in Lev, meaning the people and companies they know. That covers contacts and companies (lenders, sponsors, equity, brokers and others), their phones, emails, last exchange, notes and lender details, labels, and contact and company boards. It answers who they know at a firm, who has engaged, who should be the primary contact, and counts across the CRM. It also handles looking up, creating and updating contacts and companies, including pasted lists and spreadsheet imports. It does not find new people or companies on the web, and it sends no email or outreach."
 ---
 
 # CRM

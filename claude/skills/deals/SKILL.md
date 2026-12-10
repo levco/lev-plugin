@@ -1,6 +1,6 @@
 ---
 name: deals
-description: Use for anything about the user's Lev deals and the lenders on them. That covers a named deal, what to do next on it, "my deals" or a pipeline, and the lenders on a deal: their status, what they said or wrote, and which threads wait on the user. It also covers term sheets and quotes, counts and totals across deals, and changes: creating or editing a deal, moving its stage, archiving, adding lenders, changing a lender's status, recording a quote, notes and the deal team. Lender search, deal files, memos and underwriting models have their own skills.
+description: "Use for anything about the user's Lev deals and the lenders on them. That covers a named deal, what to do next on it, \"my deals\" or a pipeline, and the lenders on a deal: their status, what they said or wrote, and which threads wait on the user. It also covers term sheets and quotes, counts and totals across deals, and changes: creating or editing a deal, moving its stage, archiving, adding lenders, changing a lender's status, recording a quote, notes and the deal team. Lender search, deal files, memos and underwriting models have their own skills."
 ---
 
 # Deals
