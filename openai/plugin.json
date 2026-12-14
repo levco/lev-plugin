@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "lev-cre",
+  "name": "app-69f1045fd7f881918fbbf039156fc4b4",
   "version": "0.1.0",
-  "description": "Work your commercial real estate deals in Lev from a conversation: deals and lenders, CRM, lender search, deal files, memos and underwriting models, through the Lev connector.",
+  "description": "Manage commercial real estate deals in Lev. Track lender responses, update contacts, search deal files, and start investment memos and underwriting models.",
   "author": {
     "name": "Lev",
     "url": "https://lev.com"
@@ -22,7 +22,7 @@
       "interface": {
         "displayName": "Lev",
         "shortDescription": "Work your deals in Lev",
-        "longDescription": "Lev is a commercial real estate debt placement platform. This plugin connects to your Lev account and adds workflows for your deals and the lenders on them, your CRM, Lev's AI lender search, deal files and data rooms, and starting Lev's memo and underwriting-model agents. It acts as you, in your active Lev account, and sees only what you can see. Changes are real; paid steps such as a lender match or a contact reveal follow your account's approval settings.",
+        "longDescription": "Connect your Lev account to manage commercial real estate deals in ChatGPT. Review your pipeline, find lenders, track replies, update contacts, and search documents in your deal rooms. You can also ask Lev to draft an investment memo or build an underwriting model.\n\nThe plugin uses your existing Lev permissions and approval settings. Changes you make in ChatGPT update your Lev workspace.\n\nLev keeps most account data for as long as your account is active, with no fixed expiration date. You can request deletion at trust@lev.com, including after you close your account. Lev processes requests within 30 days. Some records may remain for compliance purposes.",
         "developerName": "Lev",
         "category": "Business & Operations",
         "capabilities": [
@@ -95,7 +95,7 @@
         "commerce_description": "This plugin does not sell products or process payments. Lender matches, contact reveals and memo or model builds draw on the allowance already included in the user's Lev account, as they do in Lev's own app; the plugin never starts a purchase or an upgrade."
       },
       "publication": {
-        "release_notes": "First release: deals and the lenders on them, CRM, lender search, deal files, and starting Lev's memo and underwriting-model agents."
+        "release_notes": "Adds six skills to the existing Lev connection for managing deals and contacts, finding lenders, searching deal files, drafting investment memos, and building underwriting models."
       }
     }
   }
