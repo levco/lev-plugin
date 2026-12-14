@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "lev": {
+    "lev-staging": {
       "type": "http",
-      "url": "https://mcp.lev.com/mcp"
+      "url": "https://lev-mcp-server.staging.lev.com/mcp"
     }
   }
 }

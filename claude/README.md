@@ -1,6 +1,8 @@
-# Lev
+# Lev Staging
 
-Work your commercial real estate deals in [Lev](https://lev.com) from Claude or ChatGPT. The plugin connects your assistant to your Lev account through Lev's connector at `https://mcp.lev.com/mcp`. It also adds skills that teach the assistant how Lev's deals, lenders, CRM and files fit together, and how to run Lev's own workflows well.
+This branch packages Lev for internal testing against staging. Sign in with an account that has access to Lev Staging. Tool actions and agent runs affect staging data.
+
+Work your commercial real estate deals in [Lev](https://lev.com) from Claude or ChatGPT. The plugin connects your assistant to your Lev account through Lev's connector at `https://lev-mcp-server.staging.lev.com/mcp`. It also adds skills that teach the assistant how Lev's deals, lenders, CRM and files fit together, and how to run Lev's own workflows well.
 
 ![Lev](assets/logo.png)
 
@@ -32,11 +34,11 @@ Lev's screens, such as the deal card, the lender search and the vault, open as M
 
 You need a Lev account. Memo and model builds, lender matches and contact reveals use your account's Lev allowance, as they do in Lev's app.
 
-If you already added Lev's connector in Claude or ChatGPT, the plugin uses the same server, so you see one set of Lev tools, with the skills on top.
+If you already connected Lev in Claude or ChatGPT, select the Lev Staging plugin and sign in to its staging connection.
 
 ## How it works and what it sends
 
-- **One connection.** Everything goes to Lev's server at `https://mcp.lev.com/mcp`, signed in as you. The plugin runs no code on your machine and contacts no other service.
+- **One connection.** Everything goes to Lev's server at `https://lev-mcp-server.staging.lev.com/mcp`, signed in as you. The plugin runs no code on your machine and contacts no other service.
 - **What Lev sees.** Your requests to Lev's tools: the questions the assistant asks of your Lev data, and the changes you ask it to make. Lev records tool calls to run and improve the service, under [Lev's privacy policy](https://lev.com/privacy).
 - **Your permissions.** The assistant acts as you, in your active Lev account, and sees only what you can see in Lev.
 - **Changes are real.** Creating or editing deals, contacts, notes and files changes your Lev records. Paid steps and actions your account set to need approval stop for your review first. You can adjust those approval preferences by asking the assistant.
@@ -46,8 +48,8 @@ If you already added Lev's connector in Claude or ChatGPT, the plugin uses the s
 
 This repository holds one plugin per directory, built from the same skills:
 
-- `claude/`: the Claude plugin (`.claude-plugin/plugin.json`, `.mcp.json`). Submit this folder to Anthropic's directory.
-- `openai/`: the OpenAI (Agent Plugins) plugin (`plugin.json`, `mcp.json`). Submit this folder to OpenAI.
+- `claude/`: the Claude plugin (`.claude-plugin/plugin.json`, `.mcp.json`). Use this folder to test in Claude.
+- `openai/`: the OpenAI (Agent Plugins) plugin (`plugin.json`, `mcp.json`). Use this folder to test in ChatGPT or Codex.
 
 Each has the same `skills/<name>/SKILL.md`, this README, the license and the Lev logo in `assets/`. They're kept apart because each directory reads only its own manifest files, and Claude's refuses OpenAI's connector file.
 

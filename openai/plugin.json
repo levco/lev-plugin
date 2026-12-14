@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "lev-cre",
+  "name": "lev-cre-staging",
   "version": "0.1.0",
-  "description": "Work your commercial real estate deals in Lev from a conversation: deals and lenders, CRM, lender search, deal files, memos and underwriting models, through the Lev connector.",
+  "description": "Test Lev’s deal, CRM, lender search, deal vault, memo and underwriting workflows against Lev Staging.",
   "author": {
     "name": "Lev",
     "url": "https://lev.com"
@@ -20,9 +20,9 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Lev",
-        "shortDescription": "Work your deals in Lev",
-        "longDescription": "Lev is a commercial real estate debt placement platform. This plugin connects to your Lev account and adds workflows for your deals and the lenders on them, your CRM, Lev's AI lender search, deal files and data rooms, and starting Lev's memo and underwriting-model agents. It acts as you, in your active Lev account, and sees only what you can see. Changes are real; paid steps such as a lender match or a contact reveal follow your account's approval settings.",
+        "displayName": "Lev Staging",
+        "shortDescription": "Test deal workflows in Lev Staging",
+        "longDescription": "This internal test plugin connects to your Lev Staging account. It includes deal, CRM, lender search, deal vault, memo and underwriting workflows. Changes and agent runs affect the staging account.",
         "developerName": "Lev",
         "category": "Business & Operations",
         "capabilities": [
@@ -95,7 +95,7 @@
         "commerce_description": "This plugin does not sell products or process payments. Lender matches, contact reveals and memo or model builds draw on the allowance already included in the user's Lev account, as they do in Lev's own app; the plugin never starts a purchase or an upgrade."
       },
       "publication": {
-        "release_notes": "First release: deals and the lenders on them, CRM, lender search, deal files, and starting Lev's memo and underwriting-model agents."
+        "release_notes": "Internal staging build with the same workflows as the Lev production plugin."
       }
     }
   }

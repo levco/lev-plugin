@@ -1,8 +1,8 @@
 {
-  "name": "lev-cre",
-  "displayName": "Lev",
+  "name": "lev-cre-staging",
+  "displayName": "Lev Staging",
   "version": "0.1.0",
-  "description": "Work your commercial real estate deals in Lev from a conversation: deals and lenders, CRM, lender search, deal files, memos and underwriting models, through the Lev connector.",
+  "description": "Test Lev’s deal, CRM, lender search, deal vault, memo and underwriting workflows against Lev Staging.",
   "author": {
     "name": "Lev",
     "url": "https://lev.com"

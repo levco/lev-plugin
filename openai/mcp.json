@@ -1,22 +1,9 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
-    "lev": {
+    "lev-staging": {
       "type": "streamable-http",
-      "url": "https://mcp.lev.com/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "authorizationUrl": "https://mcp.lev.com/authorize",
-            "tokenUrl": "https://mcp.lev.com/token",
-            "registrationUrl": "https://mcp.lev.com/register",
-            "client": {
-              "mode": "dcr"
-            }
-          }
-        }
-      }
+      "url": "https://lev-mcp-server.staging.lev.com/mcp"
     }
   }
 }
