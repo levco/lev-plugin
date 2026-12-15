@@ -61,7 +61,7 @@ Answer inventories and document questions with reads; no screen is needed. Use `
 - **Sharing:** read a room's sharing setup with GraphQL, including disabled grants. Read company, invited-user and general-link records by their schema descriptions. Reading settings must never create or enable a link. Files the owner can see do not prove what recipients see. When you explain what a visitor can do, tell public viewing apart from authenticated uploads.
 - **Extraction status:** read a file's extraction status and fact counts from its vault entry. A status question starts nothing.
 - **Starting extraction:** an explicit request to extract the identified files is enough to call the extraction mutation.
-  - Extraction can cost allowance, and Lev may answer that the step needs approval. Follow the approval flow in the server's instructions. If the user already clearly authorized that exact extraction, record it with `resolve_action` for that action and revision, without remembering a preference.
+  - Extraction can cost allowance, and Lev may answer that the step needs approval. Follow the approval flow in the server's instructions. Asking for the extraction is not approving its cost, so show the user the approval and wait for their answer. A user who does not want to be asked can choose automatic approval there.
   - If extraction was your suggestion rather than the user's request, ask first. Reading or summarizing a file is not a request to extract it.
   - Check the current state first: extraction may already be running automatically, and it can reprocess enrolled files.
   - Extraction runs in the background. Report each file's outcome, keep "started" apart from "finished", and check state before retrying an uncertain result.
