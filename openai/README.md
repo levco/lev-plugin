@@ -2,8 +2,6 @@
 
 Work your commercial real estate deals in [Lev](https://lev.com) from Claude or ChatGPT. The plugin connects your assistant to your Lev account through Lev's connector at `https://mcp.lev.com/mcp`. It also adds skills that teach the assistant how Lev's deals, lenders, CRM and files fit together, and how to run Lev's own workflows well.
 
-![Lev](assets/logo.png)
-
 ## What it does
 
 | Skill | Use it for |
@@ -49,7 +47,7 @@ This repository holds one plugin per directory, built from the same skills:
 - `claude/`: the Claude plugin (`.claude-plugin/plugin.json`, `.mcp.json`). Submit this folder to Anthropic's directory.
 - `openai/`: the OpenAI (Agent Plugins) plugin (`plugin.json`, `mcp.json`). Submit this folder to OpenAI.
 
-Each has the same `skills/<name>/SKILL.md`, this README, the license and the Lev logo in `assets/`. They're kept apart because each directory reads only its own manifest files, and Claude's refuses OpenAI's connector file.
+Each has the same `skills/<name>/SKILL.md`, this README and the license. They're kept apart because each directory reads only its own manifest files, and Claude's refuses OpenAI's connector file.
 
 ## Support
 
