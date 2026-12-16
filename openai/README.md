@@ -33,7 +33,7 @@ If you already added Lev's connector in Claude or ChatGPT, the plugin uses the s
 ## How it works and what it sends
 
 - **One connection.** Everything goes to Lev's server at `https://mcp.lev.com/mcp`, signed in as you. The plugin runs no code on your machine and contacts no other service.
-- **What Lev sees.** Your requests to Lev's tools: the questions the assistant asks of your Lev data, and the changes you ask it to make. Lev records tool calls to run and improve the service, under [Lev's privacy policy](https://lev.com/privacy).
+- **What Lev sees.** Your requests to Lev's tools: the questions the assistant asks of your Lev data, and the changes you ask it to make. [Lev's privacy policy](https://lev.com/privacy) covers how Lev handles them.
 - **Your permissions.** The assistant acts as you, in your active Lev account, and sees only what you can see in Lev.
 - **Changes are real.** Creating or editing deals, contacts, notes and files changes your Lev records. Paid steps and actions your account set to need approval stop for your review first. You can adjust those approval preferences by asking the assistant.
 - **Lev's agents.** Memo and underwriting-model builds run on Lev's own agents inside Lev. The assistant starts them, relays their questions and returns the finished file.
