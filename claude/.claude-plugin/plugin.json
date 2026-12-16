@@ -8,7 +8,7 @@
     "url": "https://lev.com"
   },
   "homepage": "https://lev.com",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://lev.com/privacy",
   "termsOfServiceUrl": "https://lev.com/terms",
   "supportUrl": "https://help.lev.com",
