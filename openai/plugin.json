@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "app-69f1045fd7f881918fbbf039156fc4b4",
-  "version": "0.1.0",
+  "version": "5.1.0",
   "description": "Manage commercial real estate deals in Lev. Track lender responses, update contacts, search deal files, and start investment memos and underwriting models.",
   "author": {
     "name": "Lev",
