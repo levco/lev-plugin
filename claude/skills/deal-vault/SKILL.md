@@ -23,7 +23,7 @@ When the user names a destination, use it. A plain request to save something to 
 - **Read folders and entries** of the right vault with GraphQL. An entry can hold a document or a memo. A filter for documents alone does not prove a room is empty, so use the scope the question asks for and read every page.
 - **What a document says:**
   - Start from the Index. Its facts and observations carry the values and the source text and pages they came from.
-  - When the question needs the file itself, a document offers a short-lived signed download link. Open it only if the host can read files from a link, and present it to the user labeled with the file name. Never store it.
+  - When the question needs the file itself, a document offers a short-lived signed link to the file. Open it only if the host can read files from a link, and present it to the user labeled with the file name. Never store it.
   - A file the user attached to this conversation can be read directly.
 - Reading existing content never requires paid extraction.
 

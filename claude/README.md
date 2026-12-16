@@ -9,7 +9,7 @@ Work your commercial real estate deals in [Lev](https://lev.com) from Claude or 
 | `deals` | Where a deal stands and what to do next, your pipeline, the lenders on a deal and what they said or wrote, term sheets, counts and totals. Also creating and changing deals, moving stages, adding lenders, recording quotes, notes and the deal team. |
 | `crm` | Who you know at a firm, who has engaged, who should be the primary contact. Also looking up, creating and updating contacts and companies, labels, boards and imports from pasted lists. |
 | `lender-search` | Running Lev's AI lender match on a financing deal, reviewing why lenders matched, and adding the ones you pick to the deal. |
-| `deal-vault` | A deal's files and data rooms: finding documents and what they say (from the facts Lev extracted and their source excerpts; whole files only where your assistant can open a download link), who a room is shared with, uploading and organizing files, and fact extraction. |
+| `deal-vault` | A deal's files and data rooms: finding documents and what they say (from the facts Lev extracted and their source excerpts; whole files only where your assistant can open a link to the file), who a room is shared with, uploading and organizing files, and fact extraction. |
 | `memo` | Having Lev's memo agent build an investment memo, IC memo, offering memorandum or BOV for a deal, then following and answering it until the file is delivered. |
 | `underwriting-model` | Having Lev's underwriting-model team build a model for a deal, choosing what data it is built from, and following it to delivery. |
 
@@ -22,11 +22,9 @@ Try asking:
 
 ## Setup
 
-1. Install the plugin in Claude (Claude Code, Claude Desktop or claude.ai) or in ChatGPT/Codex.
-2. When asked, sign in to Lev. The connector uses Lev's own OAuth sign-in, and the plugin stores no keys or passwords.
-3. If you belong to more than one Lev account, ask the assistant to switch accounts.
+When asked, sign in to Lev. The connector uses Lev's own OAuth sign-in, and the plugin stores no keys or passwords. If you belong to more than one Lev account, ask the assistant to switch accounts.
 
-Lev's screens, such as the deal card, the lender search and the vault, open as MCP apps where the host supports them, such as the Claude and ChatGPT apps. Building a memo needs such a host: the memo agent asks for its template and theme on its own screen. Text-only hosts, such as a command-line agent, can do the rest with two limits: organizing a vault happens on its screen, and uploading needs either the screen or an assistant that can send the file over HTTP itself.
+Lev's screens, such as the deal card, the lender search and the vault, open as MCP apps where the host supports them, such as the Claude and ChatGPT apps. Building a memo needs such a host: the memo agent asks for its template and theme on its own screen. Text-only hosts can do the rest with two limits: organizing a vault happens on its screen, and uploading needs either the screen or an assistant that can send the file over HTTP itself.
 
 You need a Lev account. Memo and model builds, lender matches and contact reveals use your account's Lev allowance, as they do in Lev's app.
 
@@ -39,15 +37,6 @@ If you already added Lev's connector in Claude or ChatGPT, the plugin uses the s
 - **Your permissions.** The assistant acts as you, in your active Lev account, and sees only what you can see in Lev.
 - **Changes are real.** Creating or editing deals, contacts, notes and files changes your Lev records. Paid steps and actions your account set to need approval stop for your review first. You can adjust those approval preferences by asking the assistant.
 - **Lev's agents.** Memo and underwriting-model builds run on Lev's own agents inside Lev. The assistant starts them, relays their questions and returns the finished file.
-
-## Files
-
-This repository holds one plugin per directory, built from the same skills:
-
-- `claude/`: the Claude plugin (`.claude-plugin/plugin.json`, `.mcp.json`). Submit this folder to Anthropic's directory.
-- `openai/`: the OpenAI (Agent Plugins) plugin (`plugin.json`, `mcp.json`). Submit this folder to OpenAI.
-
-Each has the same `skills/<name>/SKILL.md`, this README and the license. They're kept apart because each directory reads only its own manifest files, and Claude's refuses OpenAI's connector file.
 
 ## Support
 

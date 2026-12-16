@@ -47,7 +47,7 @@ Template names are picked on the run's card, unless a tool here lists the templa
 ## Deliver
 
 - When the run completes, summarize the outcome briefly: what was built, its format, and that it was saved to the deal. Don't repeat the card's whole reply or file list. Keep its figures, links and stated limitations as given.
-- To show the finished document, open it in its viewer with `open_office_document`, passing the exact `instance_id` the run returned as the workspace id. Don't reopen a document that is already showing. A download link is not the interactive document.
+- To show the finished document, open it in its viewer with `open_office_document`, passing the exact `instance_id` the run returned as the workspace id. Don't reopen a document that is already showing. A link to the file is not the interactive document.
 - If generation, saving or opening failed, report that as the run stated it. Don't rebuild unless the user asks.
 
 ## Follow-ups

@@ -56,7 +56,7 @@ Don't add inferred classifications, document names or instructions for the team 
 ## Deliver
 
 - The team's reply is the answer. Pass on its numbers, tables, links and file delivery as given, drop only notes about its own working steps, and add nothing of your own.
-- To show the workbook, open it with `open_office_document`, passing the exact `instance_id` the run returned as the workspace id. A download link is not the interactive document.
+- To show the workbook, open it with `open_office_document`, passing the exact `instance_id` the run returned as the workspace id. A link to the file is not the interactive document.
 - If the build failed, tell the user what the team said. Don't run the same build again unless they ask.
 
 ## Rules
